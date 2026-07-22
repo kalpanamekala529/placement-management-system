@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+    <div class="dashboard">
+    <div class="search-box">
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Student by Name..."
+    >
+</div>
+
+    <div class="card">
+        <h2 id="totalStudents">0</h2>
+        <p>Total Students</p>
+    </div>
+
+    <div class="card">
+        <h2 id="cseStudents">0</h2>
+        <p>CSE</p>
+    </div>
+
+    <div class="card">
+        <h2 id="eceStudents">0</h2>
+        <p>ECE</p>
+    </div>
+
+    <div class="card">
+        <h2 id="mechStudents">0</h2>
+        <p>MECH</p>
+    </div>
+
+</div>
+    <div class="logo">
+        🎓 Placement Management System
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">🏠 Home</a></li>
+        <li><a href="#">👨 Students</a></li>
+        <li><a href="#">🏢 Companies</a></li>
+        <li><a href="#">📊 Dashboard</a></li>
+    </ul>
+</nav>
+<div id="message"></div>
+    <form id="studentForm">
+        <input type="hidden" id="studentId">
+
+        <input type="text" id="name" placeholder="Enter Name" required>
+
+        <input type="email" id="email" placeholder="Enter Email" required>
+
+        <input type="text" id="department" placeholder="Enter Department" required>
+
+        <input type="number" step="0.01" id="cgpa" placeholder="Enter CGPA" required>
+
+        <input type="text" id="phone" placeholder="Enter Phone Number" required>
+
+        <div class="button-group">
+
+<button type="submit">
+    💾 Save Student
+</button>
+
+<button type="reset">
+    🔄 Reset
+</button>
+
+</div>
+    </form>
+
+    <hr>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>CGPA</th>
+                <th>Phone</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/script.js"></script>
+<footer>
+Developed by ❤️ Mekala Kalpana
+</footer>
+</body>
+</html>

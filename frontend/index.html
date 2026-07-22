@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <nav class="navbar">
+    <div class="dashboard">
+    <div class="search-box">
+    <input
+        type="text"
+        id="search"
+        placeholder="🔍 Search Student by Name..."
+    >
+</div>
+
+    <div class="card">
+        <h2 id="totalStudents">0</h2>
+        <p>Total Students</p>
+    </div>
+
+   <div class="dashboard">
+
+    <div class="card">
+        <h2 id="totalStudents">0</h2>
+        <p>Total Students</p>
+    </div>
+
+    <div class="card">
+        <h2 id="cseStudents">0</h2>
+        <p>CSE</p>
+    </div>
+
+    <div class="card">
+        <h2 id="eceStudents">0</h2>
+        <p>ECE</p>
+    </div>
+
+    <div class="card">
+        <h2 id="eeeStudents">0</h2>
+        <p>EEE</p>
+    </div>
+
+    <div class="card">
+        <h2 id="mechStudents">0</h2>
+        <p>MECH</p>
+    </div>
+
+    <div class="card">
+        <h2 id="civilStudents">0</h2>
+        <p>CIVIL</p>
+    </div>
+
+</div>
+    <div class="logo">
+        🎓 Placement Management System
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="#">🏠 Home</a></li>
+        <li><a href="#">👨 Students</a></li>
+        <li><a href="#">🏢 Companies</a></li>
+        <li><a href="#">📊 Dashboard</a></li>
+    </ul>
+</nav>
+<div id="message"></div>
+    <form id="studentForm">
+        <input type="hidden" id="studentId">
+
+        <input type="text" id="name" placeholder="Enter Name" required>
+
+      <input
+    type="email"
+    id="email"
+    placeholder="Email"
+    required
+>
+
+        <select id="department" required>
+    <option value="">-- Select Department --</option>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="EEE">EEE</option>
+    <option value="MECH">MECH</option>
+    <option value="CIVIL">CIVIL</option>
+</select>
+
+        <input
+    type="number"
+    id="cgpa"
+    placeholder="CGPA"
+    min="0"
+    max="10"
+    step="0.01"
+    required
+>
+
+        <input
+    type="tel"
+    id="phone"
+    placeholder="Phone Number"
+    maxlength="10"
+    pattern="[0-9]{10}"
+    required
+>
+
+        <div class="button-group">
+
+<button type="submit">
+    💾 Save Student
+</button>
+
+<button type="reset">
+    🔄 Reset
+</button>
+
+</div>
+    </form>
+
+    <hr>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>CGPA</th>
+                <th>Phone</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+
+        <tbody id="studentTable">
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="js/script.js"></script>
+<footer>
+Developed by 🎓️ Kalpana Mekala
+</footer>
+</body>
+</html>
